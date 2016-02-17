@@ -6,3 +6,34 @@ iPhone の Safari には、動画をインライン再生できない(必ずフ�
 
 HLSInlinePlayer.js はこの制限をなくし、
 HLS(Http Live Streaming)を、自由な位置とサイズでオーバーレイ表示するための実装を提供します。
+
+## Browser Support
+
+HLSInlinePlayer.js は iPhone Safari で効果を発揮するライブラリですが、それ以外の環境でも動作します。
+(iPhone Safari 以外の環境では、最初からインライン再生可能です)
+
+HLSInlinePlayer.js は WebAudio と Canvas を使用するため、これらが機能する必要があります。
+
+| OS      | Browser   | Support | Note         |
+|---------|-----------|---------|--------------|
+| Windows | IE 11     | x       | NO WebAudio  |
+|         | Edge      | ?       |              |
+|         | Chrome    | ?       |              |
+|         | Firefox   | ?       |              |
+| Mac     | Safari    | ?       |              |
+|         | Chrome    | ?       |              |
+|         | Firefox   | ?       |              |
+| Android | Chrome    | ?       |              |
+|         | Firefox   | ?       |              |
+| iOS     | Safari    | ?       |              |
+|         | Chrome    | ?       |              |
+|         | Firefox   | ?       |              |
+| iOS     | UIWebView | ?       |              |
+|         | WKWebView | ?       |              |
+
+iOS の WebView ではもっと[簡単な解決方法](http://stackoverflow.com/questions/3699552/html5-inline-video-on-iphone-vs-ipad-browser)があります。
+
+- `webview.allowsInlineMediaPlayback = YES;` to Obj-C / Swift
+- `<preference name="AllowInlineMediaPlayback" value="true" />` to config.xml
+- `<video width="320" height="480" webkit-playsinline playsinline>`
+
