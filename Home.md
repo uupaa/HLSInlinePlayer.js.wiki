@@ -31,7 +31,7 @@ HLSInlinePlayer.js は WebAudio と Canvas を使用するため、これらが�
 | iOS     | UIWebView | ?       |              |
 |         | WKWebView | ?       |              |
 
-iOS の WebView ではもっと[簡単な解決方法](http://stackoverflow.com/questions/3699552/html5-inline-video-on-iphone-vs-ipad-browser)があります。
+iOS の WebView なら、もっと[簡単な解決方法](http://stackoverflow.com/questions/3699552/html5-inline-video-on-iphone-vs-ipad-browser)があります。
 
 - `webview.allowsInlineMediaPlayback = YES;` to Obj-C / Swift
 - `<preference name="AllowInlineMediaPlayback" value="true" />` to config.xml
